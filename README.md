@@ -89,9 +89,3 @@ return 0 "I'm done, successfully"
 
 ---
 
-📂 REPO STRUCTURE
-
-```
-CPP-Syntax-Explained/
-├── README.md
-└── main.cpp

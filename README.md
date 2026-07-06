@@ -1,93 +1,97 @@
-# Penjelasan-Syntax-c-
----
-
-# 🧠 Logika Dasar C++ yang Faris Sudah Pahami:
+# 🧠 C++ Basic Logic — What Faris Has Understood
 
 ---
 
-# 1. include <iostream>
+📌 1. #include <iostream>
 
-· Logika: "Kita mau pake fitur bawaan C++ buat ngurus input dan output."
-· Analogi: Kayak kita mau masak, kita ambil panci dulu dari rak dapur. iostream itu panci khusus buat masak teks di layar dan ambil input dari keyboard.
-
----
-
-# 2. using namespace std;
-
-· Logika: "Biar kita nggak usah nulis std:: di depan setiap perintah."
-· Analogi: Kayak kita bilang "Mau minum" tanpa harus nyebut "gelas yang di rak atas, warna bening, isi air". Kita cukup bilang "minum" dan semua orang paham.
+· Logic: "We want to use C++'s built-in features for input and output."
+· Analogy: Like when we want to cook, we first take a pan from the kitchen shelf. iostream is that special pan for displaying text on screen and taking input from the keyboard.
 
 ---
 
-# 3. int main()
+📌 2. using namespace std;
 
-· Logika: "Ini adalah pintu masuk program. Dari sini semua perintah dimulai."
-· Analogi: Kayak pintu depan rumah. Kalau nggak ada pintu, nggak ada yang bisa masuk. Begitu juga program, kalau nggak ada main(), program nggak tahu mau mulai dari mana.
-
----
-
-# 4. string nama; dan int umur;
-
-· Logika: "Kita siapkan dua kotak kosong buat nyimpen data. Satu buat teks (string), satu buat angka (int)."
-· Analogi: Kayak kita siapin kertas buat nulis nama, dan kalkulator buat nyimpen angka umur.
+· Logic: "So we don't have to write std:: in front of every command."
+· Analogy: Like saying "I want to drink" without having to specify "the glass on the top shelf, clear, filled with water." We just say "drink" and everyone understands.
 
 ---
 
-# 5. cout << "teks";
+📌 3. int main()
 
-· Logika: "Cetak teks ke layar."
-· Analogi: Kayak kita ngomong ke orang lain. cout itu mulut kita, << itu arah suara kita, dan teks di dalam "..." itu kata-kata yang keluar.
-
----
-
-# 6. cin >> nama;
-
-· Logika: "Ambil input dari keyboard, simpan ke variabel nama."
-· Analogi: Kayak kita mendengarkan orang lain bicara. cin itu telinga kita, >> itu arah suara masuk, dan nama itu tempat kita nyimpen apa yang didengar.
+· Logic: "This is the program's entry point. All commands start from here."
+· Analogy: Like the front door of a house. Without a door, no one can enter. Same with a program — without main(), the program doesn't know where to start.
 
 ---
 
-# 7. return 0;
+📌 4. string name; and int age;
 
-· Logika: "Program selesai dengan sukses, nggak ada error."
-· Analogi: Kayak kita bilang "Selesai!" setelah selesai ngobrol, tandanya obrolan beres dan nggak ada masalah.
+· Logic: "We prepare two empty boxes to store data. One for text (string), one for numbers (int)."
+· Analogy: Like preparing a paper to write a name, and a calculator to store an age number.
 
 ---
 
-# 🎯 Logika Alur Program yang Faris Tulis:
+📌 5. cout << "text";
+
+· Logic: "Print text to the screen."
+· Analogy: Like speaking to someone else. cout is our mouth, << is the direction of our voice, and the text inside "..." are the words that come out.
+
+---
+
+📌 6. cin >> name;
+
+· Logic: "Take input from the keyboard, store it in the variable name."
+· Analogy: Like listening to someone else speak. cin is our ear, >> is the direction of incoming sound, and name is where we store what we heard.
+
+---
+
+📌 7. return 0;
+
+· Logic: "The program finishes successfully, with no errors."
+· Analogy: Like saying "Done!" after finishing a conversation — it signals that everything is complete and there were no issues.
+
+---
+
+🎯 Program Flow Logic — What Faris Wrote
 
 ```cpp
-#include <iostream>   // 1. Siapkan panci (input-output)
-using namespace std;   // 2. Bilang "aku paham bahasa ini"
+#include <iostream>   // 1. Prepare the pan (input-output)
+using namespace std;   // 2. Say "I understand this language"
 
-int main() {           // 3. Mulai dari sini
+int main() {           // 3. Start from here
 
-    string nama;       // 4. Siapkan kertas buat nama
-    int umur;          // 5. Siapkan kalkulator buat umur
+    string name;       // 4. Prepare paper for name
+    int age;           // 5. Prepare calculator for age
 
-    cout << "Siapa nama kamu? ";   // 6. Tanya ke layar
-    cin >> nama;                  // 7. Denger jawaban, simpan di kertas
+    cout << "What is your name? ";   // 6. Ask on screen
+    cin >> name;                     // 7. Listen to answer, store on paper
 
-    cout << "Berapa umur kamu? "; // 8. Tanya lagi
-    cin >> umur;                  // 9. Denger jawaban, simpan di kalkulator
+    cout << "How old are you? ";     // 8. Ask again
+    cin >> age;                      // 9. Listen to answer, store in calculator
 
-    cout << "Halo " << nama << ", umur kamu " << umur << " tahun!"; // 10. Ucapin hasil
-    return 0;                    // 11. Selesai, program beres
+    cout << "Hello " << name << ", you are " << age << " years old!"; // 10. Say the result
+    return 0;                        // 11. Done, program finished
 }
 ```
 
 ---
 
-# 🧠 Ringkasan Logika yang Harus Diingat:
+🧠 Summary of Logic to Remember
 
-Kode Arti Logika
-#include "Aku mau pake alat ini"
-main() "Aku mulai dari sini"
-{} "Ini blok kode"
-cout "Aku bicara ke layar"
-cin "Aku dengar dari keyboard"
-string "Ini buat teks"
-int "Ini buat angka"
-return 0 "Aku selesai, sukses"
+Code Logical Meaning
+#include "I want to use this tool"
+main() "I start from here"
+{ } "This is a code block"
+cout "I speak to the screen"
+cin "I listen from the keyboard"
+string "This is for text"
+int "This is for numbers"
+return 0 "I'm done, successfully"
 
 ---
+
+📂 REPO STRUCTURE
+
+```
+CPP-Syntax-Explained/
+├── README.md
+└── main.cpp
